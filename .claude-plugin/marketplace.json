@@ -1,0 +1,5 @@
+{
+  "name": "gdouglas-md-preview",
+  "owner": { "name": "gdouglas" },
+  "plugins": [{ "name": "md-preview", "source": "./" }]
+}

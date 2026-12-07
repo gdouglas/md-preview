@@ -1,0 +1,1 @@
+{ "name": "md-preview", "version": "0.1.0", "description": "Previews the Markdown file Claude last wrote or edited, with Open in Obsidian for vault files", "types": "./types/index.d.ts" }
